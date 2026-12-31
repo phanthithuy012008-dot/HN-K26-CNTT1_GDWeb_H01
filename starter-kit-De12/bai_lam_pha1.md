@@ -3,9 +3,9 @@
 - **Mã đề:** 12
 - **Họ tên:**Lê Quang Hào
 - **Lớp:**CNTT1
-- **Link repository:**https://github.com/phanthithuy012008-dot
+- **Link repository:**
 - **Hệ điều hành (Windows/macOS):**windows
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục banhxe. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 

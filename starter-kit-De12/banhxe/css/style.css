@@ -310,3 +310,64 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+img {
+  max-width: 100%;
+  height: auto;
+}
+```css
+/* ===== MỤC 4.7: RESPONSIVE MOBILE-FIRST ===== */
+
+/* Danh sách xe đạp */
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2%;
+}
+
+/* Điện thoại: 1 thẻ/hàng */
+.card {
+  flex-basis: 100%;
+}
+
+/* Bố cục chính trên điện thoại */
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sidebar {
+  width: 100%;
+}
+
+.content {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Máy tính bảng: từ 768px */
+@media screen and (min-width: 768px) {
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+/* Máy tính: từ 1024px */
+@media screen and (min-width: 1024px) {
+  .layout {
+    flex-direction: row;
+  }
+
+  .sidebar {
+    flex: 0 0 240px;
+  }
+
+  .content {
+    flex: 1;
+  }
+
+  .card {
+    flex-basis: 31%;
+  }
+}
+```
