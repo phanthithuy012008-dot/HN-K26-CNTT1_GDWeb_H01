@@ -3,9 +3,9 @@
 - **Mã đề:** 12
 - **Họ tên:**Lê Quang Hào
 - **Lớp:**CNTT1
-- **Link repository:**
+- **Link repository:**https://github.com/phanthithuy012008-dot/HN-K26-CNTT1_GDWeb_H01/edit/main/starter-kit-De12/bai_lam_pha2.md
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**ChatCPT
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://chatgpt.com/share/6b360ba8-f0a0-83ee-8a96-717ac49a68d8
 
 ## 4.7. Responsive mobile-first
 
