@@ -5,7 +5,7 @@
 - **Lớp:**CNTT1
 - **Link repository:**
 - **Hệ điều hành (Windows/macOS):**windows
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chorome
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục banhxe. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
